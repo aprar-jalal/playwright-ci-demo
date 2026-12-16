@@ -13,7 +13,7 @@ from playwright.sync_api import Error, Page, expect
 def test_by_test_id(shop: Page):
     # Reads the data-testid attribute. It exists ONLY for tests, so designers
     # and copywriters have no reason to change it. Most stable.
-    shop.get_by_test_id("add-coffee").click()
+    shop.get_by_test_id("add-coff").click()
     expect(shop.get_by_test_id("cart-count")).to_have_text("1")
 
 
