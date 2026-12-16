@@ -63,3 +63,5 @@ CSS only touches the accessibility tree in one way: **hidden things leave it**. 
 - Change `.hidden { display: none; }` to `.hidden { opacity: 0; }` in `shop.html` and rerun test 3. The form is now invisible to your eyes but still in the tree, so `to_have_count(0)` fails.
 - Delete the `aria-label` line in the JS `render()` function. The 🗑 button's name becomes "🗑" and the role-based tests in test 2 fail, which is exactly the accessibility bug a screen reader user would hit.
 - Rename `btn-x7f2` in the CSS and HTML. Only `test_by_css_class` fails.
+
+
