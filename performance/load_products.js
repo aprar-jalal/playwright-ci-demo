@@ -2,7 +2,7 @@ import http from 'k6/http';
 import { check, sleep } from 'k6';
 
 export const options = {
-  vus: 5,          // 5 virtual users at the same time
+  vus: 6,          // 5 virtual users at the same time
   duration: '20s', // for 20 seconds
    thresholds: {
     http_req_duration: ['p(95)<500'],  // 95% of requests under 500 ms
